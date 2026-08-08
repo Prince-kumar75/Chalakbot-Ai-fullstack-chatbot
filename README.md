@@ -1,4 +1,4 @@
-# NexusAI - Full-Stack AI Chatbot Web Application
+# ChalakbotAI - Full-Stack AI Chatbot Web Application
 
 NexusAI is a premium, full-stack, context-aware AI chatbot built with FastAPI on the backend and React (Vite) on the frontend. The system supports full user registration/login (using JWT security) and conversation history management.
 
