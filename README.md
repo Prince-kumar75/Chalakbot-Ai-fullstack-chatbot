@@ -2,8 +2,6 @@
 
 NexusAI is a premium, full-stack, context-aware AI chatbot built with FastAPI on the backend and React (Vite) on the frontend. The system supports full user registration/login (using JWT security) and conversation history management.
 
-The UI features a stunning, tone-on-tone **grey and black visual design** with glassmorphism panels, responsive layouts, typing indicators, and support for rendering lists, bold highlights, and code blocks returned by the AI.
-
 ---
 
 ## Technical Architecture
@@ -23,14 +21,6 @@ The UI features a stunning, tone-on-tone **grey and black visual design** with g
 4. **Instant SQLite Fallback:** Runs instantly without requiring manual database installations. It falls back to a local SQLite database (`chatbot.db`) if MongoDB isn't running.
 5. **Interactive UI Suggestions:** Start blank chats immediately using the interactive prompt starter cards.
 6. **Keyless Demo Mode:** Allows testing the application logic immediately even before setting up a Gemini API Key.
-
----
-
-## Prerequisites
-
-- **Python** (version 3.10+)
-- **Node.js** (version 18+)
-- *(Optional)* **MongoDB** (if you want to test the full production database mode)
 
 ---
 
